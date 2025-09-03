@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+torch
+torchvision
+pillow
+numpy
+python-dotenv
+redis
+fastapi-limiter
+requests
+python-multipart
